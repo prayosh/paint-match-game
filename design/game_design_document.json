@@ -1,0 +1,114 @@
+{
+  "title": "Paint Pop",
+  "language": [
+    "en"
+  ],
+  "hook": "Spin and match bright colors",
+  "game_overview": "A cheerful kids' art-studio color-matching game where players spin a color wheel to match target swatches alongside an animated artist buddy.",
+  "artstyle": "cartoon",
+  "genre": "puzzle",
+  "winning_condition": "Complete all 10 rounds of Studio Challenge earning at least 15 total stars to win the Master Painter ribbon and unlock a celebratory confetti finale, or continue in Endless Studio mode to set new personal best points.",
+  "losing_condition": "In 10-Round Studio Challenge, finishing all 10 rounds with fewer than 15 total stars shows a warm 'Keep Practicing!' summary screen inviting an immediate replay; individual rounds scoring below 55% award 0 stars and trigger a playful Oops reaction.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "portrait",
+    "landscape"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": true,
+  "mobile_playable": true,
+  "tv_playable": false,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "Touch: Tap / Drag on Colour Wheel / Mouse Drag",
+      "action": "Pick hue and saturation continuously on the interactive colour wheel with a live preview swatch."
+    },
+    {
+      "input": "Touch: Tap / Drag on Brightness Slider / Mouse Drag",
+      "action": "Adjust the shade and brightness of the selected colour from deep dark tones to bright pastel tints."
+    },
+    {
+      "input": "Enter / Spacebar / Touch: Tap Save & Check Button",
+      "action": "Lock in the chosen colour, calculate the perceptual match percentage, award stars and points, and trigger Pip's reaction."
+    },
+    {
+      "input": "Arrow Keys (Left/Right/Up/Down)",
+      "action": "Fine-tune the colour wheel hue angle and saturation, or step brightness with Shift + Up/Down."
+    },
+    {
+      "input": "M Key / Touch: Tap Sound Toggle Button",
+      "action": "Toggle cheerful studio background music and playful sound effects on or off."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "No virtual pad. Players directly tap or drag anywhere on the circular colour wheel and the horizontal brightness slider with a single finger, and tap large kid-friendly rounded pill buttons for Play, Save/Check, Next Round, and Sound Toggle. Pointer capture keeps drags smooth even if a finger slides slightly outside the wheel edge, while keyboard arrow keys and Enter remain active on desktop.",
+      "summary": "Direct tap and drag interaction on the colour wheel, shade slider, and chunky rounded buttons with no virtual pad."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Toybox Tactility: Chunky rounded buttons, squishy press animations, and bright art-studio badges make every interaction feel like a friendly physical toy. 2. Instant Visual Clarity: Side-by-side target and live preview swatches paired with an intuitive hue wheel and brightness slider let kids understand the goal in two seconds without reading long instructions. 3. Expressive Companion Delight: Pip the corner artist buddy reacts warmly to every moment—waving hello, thinking along, cheering with sparkles, or giggling through cute oops moments.",
+      "summary": "Playful, tactile, encouraging color discovery designed for kids."
+    },
+    {
+      "title": "Core Loop",
+      "content": "1. Round Start: A fresh Target Colour swatch appears near the top with a fun color name (e.g., 'Sunny Banana', 'Berry Splash', 'Minty Frog'), while Pip waves 'Hi!' from the bottom-left corner. 2. Colour Mixing: The player drags around the interactive colour wheel and adjusts the brightness/shade slider; a live preview swatch updates in real time while Pip switches to her Thinking/Concentrating pose. 3. Save & Check: Tapping the prominent Save/Check pill button calculates perceptual match accuracy (0% to 100%), awards 0 to 3 gold stars and up to 1000 round points, compares Target vs. Your Colour side by side, and animates Pip's Happy Cheer or cute Oops reaction. 4. Progression: Tap Next Round to advance across the 10-round Studio Challenge (or Endless Studio mode) toward the Master Painter finale.",
+      "summary": "See target color -> Spin wheel & slide brightness -> Save/Check match % -> Celebrate with Pip -> Next round."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Interactive Colour Wheel & Brightness Slider: A responsive high-DPI circular hue-saturation wheel paired with a vibrant brightness/lightness slider and chunky draggable picker thumbs. 2. Perceptual Match Percentage: Compares target and picked colors using perceptual CIELAB color distance mapped to a fair, kid-friendly 0%–100% score (e.g., '94% Match!'). 3. Star Tiers & Streak Bonus: 90%–100% awards 3 Stars + 1000 pts, 75%–89% awards 2 Stars + 700 pts, 55%–74% awards 1 Star + 400 pts, and below 55% awards 0 Stars + 100 encouragement pts. Consecutive 2+ star rounds build a Rainbow Streak multiplier badge. 4. Playful Target Swatch Cards: Over 30 curated named kid-friendly colors spanning warm, cool, pastel, and vivid hues, plus procedural color generation for Endless Studio mode.",
+      "summary": "Interactive HSL colour wheel, shade slider, perceptual match scoring, and star streaks."
+    },
+    {
+      "title": "Movement & Scrolling Alignment",
+      "content": "Scrolling Axis: Static single-screen layout with zero scrolling. Asset Orientation Baseline: All UI cards, buttons, colour wheel, and corner character portraits face directly forward toward the player. Player Controls & Action Mappings: Direct pointer/touch drag on the wheel maps polar coordinates (angle to Hue 0-360, radius to Saturation 0-100%) and linear X drag on the brightness bar maps Lightness (15%-88%); Arrow keys nudge hue/saturation and Enter triggers 'check_match'. Movement Physics Dynamics: Smooth damped spring easing on picker knobs, button press squashes, and character reaction pops with zero drift or unwanted momentum on release. Camera Behavior & Windowing: Fixed camera centered on a vertical Portrait Mode studio frame on mobile/portrait screens, while scaling responsively across the full viewport over the art-studio backdrop on desktop/landscape screens without black sidebars.",
+      "summary": "Static single-screen portrait studio frame with direct pointer dragging."
+    },
+    {
+      "title": "Visual Hierarchy & Layering",
+      "content": "1. Layer Separation: The studio_backdrop uses soft, warm, low-contrast pastel cream and wood-pegboard tones with zero clutter, ensuring the vivid Target Colour card, Live Preview swatch, Colour Wheel, and chunky pill buttons pop cleanly in the foreground. 2. Clear Affordance: Draggable handles have thick crisp white borders and subtle drop shadows; the Save/Check button uses a high-contrast glossy emerald/coral pill treatment that gently pulses once the player starts mixing. 3. Single-Screen Portrait Framing: Top header bar holds Round Badge, Star/Score Pill, and Sound Toggle; upper zone holds the framed Target Colour card and Live Preview swatch; middle zone holds the generous interactive Colour Wheel and Brightness Slider; lower zone holds the prominent Save/Check (or Next Round) pill button alongside Pip cleanly nestled in the bottom-left corner with zero overlap on interactive controls. 4. Full Canvas Utilization: The responsive art-studio backdrop fills 100% of both portrait and landscape viewports cleanly without black sidebars, keeping the vertical portrait studio playboard generously sized and centered.",
+      "summary": "Pastel studio backdrop behind high-contrast color swatches, tactile wheel, and unobstructed corner mascot."
+    },
+    {
+      "title": "Characters & Reactions",
+      "content": "Pip is a cheerful 2D cartoon artist girl wearing warm brown twin hair puffs with rainbow clips, a teal denim art smock over a coral striped shirt, and holding a chunky wooden paintbrush. Positioned neatly in the bottom-left corner of the studio frame (never overlapping the target swatch, wheel, slider, or action buttons), she smoothly animates with squash-and-stretch bounces, speech micro-badges, and floating particles across four states: 1. Hi / Waving (mascot_wave) on Title Screen, game start, and each new round start. 2. Thinking / Concentrating (mascot_think) whenever the player actively drags or nudges the colour wheel or brightness slider. 3. Congratulations / Happy (mascot_cheer) with cheering bounce, sparkles, and rainbow confetti when the match score is 75% or higher. 4. Ohh / Oops / Wrong (mascot_oops) with a cute surprised tilt and playful wobble when the match score is below 75%.",
+      "summary": "Pip, an expressive 2D illustrated artist girl in the corner reacting smoothly to every game beat."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "1. Live Preview Swatch: Shows the player's currently mixed color right beside the Target Colour card so kids can compare hue and lightness smoothly while dragging. 2. Playful Color Name Clues: Fun everyday names like 'Sunny Banana' or 'Ocean Breeze' give intuitive hints without giving away exact coordinates. 3. Visual Match Comparison: After pressing Save/Check, the Target Swatch and Your Swatch sit side by side inside a cheerful match meter bar showing the exact percentage and a friendly tip (e.g., 'Try a tiny bit brighter!' on low matches).",
+      "summary": "Live color preview swatch, playful color name hints, and gentle post-check comparison."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "1. Anticipation/Input Juice: Rounded buttons squash softly on press with bouncy spring release; grabbing the colour wheel enlarges the thumb loupe slightly and tints a subtle glow ring around the wheel; Pip pops smoothly into her Thinking bounce the moment mixing begins. 2. State Change Juice: Smooth animated match-percentage counter roll-up when checking a colour, star badges popping in sequentially with ascending musical chimes, and Pip smoothly transitioning poses with a brief speech bubble ('Hi!', 'Hmm...', 'Yay!', 'Oops!'). 3. Impact/Resolution Juice: High matches (75%+) launch playful canvas confetti, floating sparkle stars, and a joyful marimba fanfare; low matches trigger a gentle rubbery card wobble, a playful comical boing sound, and Pip's cute surprised bounce.",
+      "summary": "Squishy toy-button feedback, live color ripple glows, and celebratory confetti bursts."
+    },
+    {
+      "title": "Social Mechanics & Audience",
+      "content": "Single-player creative art-studio experience tailored for kids and casual players of all ages. Features cheerful visual cues, encouraging phrasing, local best-score and best-match tracking, and zero punishing timers so young players can mix colors at their own comfortable pace.",
+      "summary": "Designed for kids ages 4-10 and families enjoying creative single-player play."
+    },
+    {
+      "title": "Accessibility",
+      "content": "1. Kid-Friendly Touch Targets: All pill buttons and slider handles are at least 48px-56px tall with generous spacing to prevent accidental taps. 2. Readable Typography & Pure Swatches: Rounded playful display font paired with high-contrast labels placed cleanly outside the Target Colour and Your Colour swatches so zero text is ever written over the color fills themselves. 3. Optional Sound Toggle: One-tap speaker button in the top corner instantly mutes/unmutes Web Audio effects and studio background music. 4. Keyboard Fallback: Full arrow-key fine-tuning and Enter submission.",
+      "summary": "Large hit targets, playful color names outside pure swatches, audio mute toggle, and keyboard support."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Title Screen (featuring Paint Pop logo, studio palette icon, waving Pip, Play 10-Round Challenge and Endless Studio pill buttons, and sound toggle) -> Active Studio Round (Portrait Mode frame with Target Swatch, Live Preview, Interactive Colour Wheel, Brightness Slider, Save/Check button, and animated corner Pip) -> Round Result Banner (Match %, animated stars, side-by-side comparison, Next Round button) -> Session Summary Screen (Total Stars, Total Points, Best Match %, Play Again & Mode Switch). Persists personal best score and highest accuracy in localStorage.",
+      "summary": "Clean Title Screen, 10-Round Challenge & Endless Studio flow, and local score persistence."
+    }
+  ]
+}
