@@ -26,6 +26,8 @@ import {
   hslToCss,
 } from './colorUtils';
 import {STORAGE_KEYS, THEME, getConfig} from './constants';
+import {OfflineIndicator} from './OfflineIndicator';
+import {PWAInstallButton} from './PWAInstallButton';
 import {createTouchState, useTouchMode, useTouchReset} from './TouchMode';
 import BackgroundMusic from './utils/BackgroundMusic';
 import {
@@ -1687,6 +1689,8 @@ export default function App() {
                 </button>
               </div>
 
+              <PWAInstallButton />
+
               {/* Personal Bests (hidden on short landscape phones to guarantee zero scroll) */}
               {personalBests.bestScore > 0 && (
                 <div className="w-full [@media(max-height:450px)]:hidden bg-white/85 border-2 border-[#F0D3AE] rounded-2xl px-3 py-2 flex items-center justify-around text-xs font-extrabold text-[#6B4630]">
@@ -1806,6 +1810,8 @@ export default function App() {
                 <span>Quit to Menu</span>
               </button>
             </div>
+
+            <PWAInstallButton compact />
           </div>
         </MenuOverlay>
       )}
@@ -2021,6 +2027,8 @@ export default function App() {
           </div>
         </MenuOverlay>
       )}
+
+      <OfflineIndicator />
     </div>
   );
 }
